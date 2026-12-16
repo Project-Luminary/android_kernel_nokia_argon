@@ -281,7 +281,7 @@ KBUILD_DTBS := dtbs
 endif
 
 #DTSSUBDIR := qcom
-ifneq (,$(filter $(TARGET_PRODUCT),argon))
+ifneq (,$(findstring argon,$(TARGET_PRODUCT)))
 DTSSUBDIR := argon                                                           
 else
 DTSSUBDIR := qcom

@@ -212,7 +212,7 @@ dtb-$(CONFIG_ARCH_ZYNQ) += zynq-zc702.dtb
 targets += dtbs
 targets += $(DTB_LIST)
 
-ifneq (,$(filter $(TARGET_PRODUCT),argon)))
+ifneq (,$(findstring argon,$(TARGET_PRODUCT)))
 subdir- := argon
 else
 subdir- := qcom
